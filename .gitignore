@@ -1,0 +1,17 @@
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS and editor files
+.DS_Store
+.vscode/
+
+# Dataset downloaded separately
+KTH_TIPS/
+kth_tips_col_200x200.tar
+
+# Generated image embeddings and reference paths
+reference_data.npz
